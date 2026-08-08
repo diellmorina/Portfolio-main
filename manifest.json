@@ -1,0 +1,32 @@
+{
+  "name": "Diell Morina Portfolio",
+  "short_name": "Diell",
+  "description": "Personal portfolio website for Diell Morina - Front-End Developer",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#050816",
+  "theme_color": "#050816",
+  "icons": [
+    {
+      "src": "assets/logo.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "assets/logo.png",
+      "sizes": "540x720",
+      "type": "image/png"
+    }
+  ]
+}

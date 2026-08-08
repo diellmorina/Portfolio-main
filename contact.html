@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#050816">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Diell Morina">
+    <title>Contact — Diell Morina</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" href="assets/favicon.svg">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container nav-inner">
+            <a href="index.html#home" class="logo"><img src="assets/logo.svg" alt="Diell Morina" class="site-logo"/></a>
+            <div class="nav-actions">
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html#home">Home</a></li>
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="index.html#projects">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <button class="cta-button nav-cta"><a href="index.html#projects">View Work</a></button>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="page-shell">
+        <section class="page-hero contact-hero">
+            <div class="container">
+                <p class="hero-eyebrow">Let’s work together</p>
+                <h1>Send a message and I’ll reply as soon as possible.</h1>
+                <p class="hero-description">Use the form below to share your project idea, ask questions, or request a collaboration.</p>
+            </div>
+        </section>
+
+        <section class="contact-form-section">
+            <div class="container">
+                <form id="contactForm" class="contact-form">
+                    <div class="form-grid">
+                        <input type="text" name="firstName" id="firstName" placeholder="First Name" required>
+                        <input type="text" name="lastName" id="lastName" placeholder="Last Name" required>
+                        <input type="email" name="email" id="email" placeholder="Email" required>
+                        <input type="tel" name="phone" id="phone" placeholder="Phone">
+                    </div>
+                    <textarea name="message" id="message" rows="6" placeholder="Write your message..." required></textarea>
+                    <button type="submit" class="cta-button">Send Message</button>
+                </form>
+                <div id="contactMessage" class="contact-success" aria-live="polite"></div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
